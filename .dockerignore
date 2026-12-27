@@ -1,0 +1,13 @@
+**
+!Dockerfile
+!Directory.Build.props
+!NuGet.Config
+!src/
+!src/**
+**/bin
+**/obj
+**/uploads
+**/.keys
+**/appsettings.Local.json
+**/*.pfx
+**/.env

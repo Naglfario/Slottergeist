@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 750">
+<defs>
+<linearGradient id="wall" x2="1" y2=".6"><stop stop-color="#b77955"/><stop offset="1" stop-color="#ebbc87"/></linearGradient>
+<linearGradient id="floor" x2=".4" y2="1"><stop stop-color="#d69762"/><stop offset="1" stop-color="#a76142"/></linearGradient>
+<linearGradient id="sky" x2="0" y2="1"><stop stop-color="#99c9cc"/><stop offset="1" stop-color="#fff3cf"/></linearGradient>
+<pattern id="boards" width="70" height="20" patternUnits="userSpaceOnUse" patternTransform="skewX(-38)"><path d="M0 0V20H70" fill="none" stroke="#693b34" opacity=".3"/></pattern>
+<clipPath id="arch"><path d="M0 390V98a98 98 0 0 1 196 0v292Z"/></clipPath>
+<g id="window"><path d="M-11 400V98a109 109 0 0 1 218 0v302Z" fill="#ffe2b1"/><g clip-path="url(#arch)"><rect width="196" height="390" fill="url(#sky)"/>
+<path d="M0 330Q70 225 220 225V400H0" fill="#81a696"/><path d="M0 275Q140 271 230 365V400H0" fill="#57887b"/>
+<path d="M-10 376V310H25V320H73V298H104V350H135V302H167V320H199V400H-10Z" fill="#f3ce9c"/>
+<g stroke="#395c50" stroke-width="5" fill="none"><path d="M0 100H196M0 236H196M98 0V390M0 0L98 100 196 0"/></g></g><path d="M-14 399H212" stroke="#894e3a" stroke-width="11"/></g>
+<g id="plant" fill="#17463b"><path d="M0 0Q-75-146-137-117Q-105-45 0 0M0 0Q-16-230-70-212Q-98-170 0 0M0 0Q88-220 19-222Q-25-176 0 0M0 0Q127-93 99-148Q19-123 0 0M0 0Q89-12 124-72Q49-89 0 0"/><path d="M0 0Q-131-88-144-54Q-127-15 0 0M0 0Q-44-133-19-144Q11-125 0 0M0 0Q57-164 66-159Q103-126 0 0" fill="#488269"/><ellipse cy="0" rx="52" ry="12" fill="#663d32"/><path d="M-52 0Q0 21 52 0L37 95Q0 105-37 95" fill="#ce6943"/><path d="M-15 11L-9 98Q-25 98-37 95L-52 0Z" fill="#a24b37"/></g>
+<filter id="grain"><feTurbulence type="fractalNoise" baseFrequency=".7" numOctaves="3"/></filter>
+</defs>
+<rect width="840" height="750" fill="url(#wall)"/><path d="M0 0H840L0 270Z" fill="#ad6946" opacity=".35"/>
+<path d="M0 0H840V40H0zM0 540H840V556H0z" fill="#774234"/>
+<path d="M0 40H840V50H0zM0 532H840V540H0z" fill="#f4c996"/>
+<rect y="556" width="840" height="194" fill="url(#floor)"/><rect y="556" width="840" height="194" fill="url(#boards)"/>
+<use href="#window" x="66" y="92"/><use href="#window" x="322" y="92"/><use href="#window" x="578" y="92"/>
+<circle cx="627" cy="228" r="31" fill="#fff3ca"/>
+<path d="M0 423H840M0 432H840" stroke="#74462f" stroke-width="8"/><path d="M0 421H840" stroke="#ffdb9c" stroke-width="5"/>
+<g fill="#ffe0a2" opacity=".72"><path id="light" d="M60 570H150L-30 750H-120ZM160 570H250L70 750H-20Z"/><use href="#light" x="256"/><use href="#light" x="512"/></g>
+<path d="M0 632H840M0 646H840" stroke="#8f5838" stroke-width="6" opacity=".36"/>
+<ellipse cx="695" cy="651" rx="125" ry="17" fill="#553126" opacity=".42"/><use href="#plant" x="706" y="550"/>
+<g transform="translate(15 630)"><path d="M0 0L163-17 230-6 69 14Z" fill="#b46a42"/><path d="M0 0V14L70 28 230 7V-6L69 14Z" fill="#68382e"/><path d="M10 10V70M65 20V80M216 0V58" stroke="#4b352a" stroke-width="10"/></g>
+<rect width="840" height="750" filter="url(#grain)" opacity=".085"/></svg>

@@ -1,0 +1,23 @@
+@page "/{**path}"
+@inject Microsoft.AspNetCore.Antiforgery.IAntiforgery Tokens
+@inject IConfiguration Config
+@{ var token = Tokens.GetAndStoreTokens(HttpContext).RequestToken; }
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="csrf" content="@token" />
+  <meta name="demo" content="@(Config.GetValue<bool>("SeedDemo") ? "1" : "0")" />
+  <script src="/theme.js"></script>
+  <title>Slottergeist · Аренда залов</title>
+  <link rel="icon" href="/mark.svg" />
+  <link href="/lib/bootstrap/dist/css/bootstrap.min.css" rel="stylesheet" />
+  <link href="/site.css" rel="stylesheet" />
+</head>
+<body>
+  <div id="app"><div class="loading">Загружаем расписание…</div></div>
+  <dialog id="modal"></dialog>
+  <div id="toast" role="status" hidden></div>
+  <script type="module" src="/app.js"></script>
+</body></html>

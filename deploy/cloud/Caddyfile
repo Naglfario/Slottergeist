@@ -1,0 +1,24 @@
+(demo) {
+    header {
+        -Server
+        X-Robots-Tag "noindex, nofollow"
+        Referrer-Policy "no-referrer"
+        X-Content-Type-Options "nosniff"
+        Cache-Control "private, no-store"
+    }
+}
+
+{$SITE} {
+    import demo
+    reverse_proxy web:8080 {
+        header_up -Authorization
+    }
+}
+
+{$CRM} {
+    import demo
+    respond /hook 404
+    reverse_proxy external:8080 {
+        header_up -Authorization
+    }
+}

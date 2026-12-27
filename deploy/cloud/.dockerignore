@@ -1,0 +1,9 @@
+**
+!Dockerfile
+!publish/
+!publish/**
+**/appsettings.Local.json
+**/uploads/
+**/.keys/
+**/*.pfx
+**/.env

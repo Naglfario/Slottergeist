@@ -1,0 +1,12 @@
+<Project Sdk="Microsoft.NET.Sdk.Web">
+  <PropertyGroup><UserSecretsId>slottergeist-web-local</UserSecretsId></PropertyGroup>
+  <ItemGroup>
+    
+    <PackageReference Include="Microsoft.AspNetCore.OpenApi" Version="10.0.16" />
+    
+    <ProjectReference Include="../../src/Slottergeist.Infrastructure/Slottergeist.Infrastructure.csproj" />
+    <PackageReference Include="Microsoft.EntityFrameworkCore.Design" Version="10.0.16" PrivateAssets="all" />
+    
+  </ItemGroup>
+</Project>
+
